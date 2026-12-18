@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle drop shadow behind open book -->
+    <path
+        android:fillColor="#331E0A45"
+        android:pathData="M29,39.5 C36,37 46,39.5 54,44.5 C62,39.5 72,37 79,39.5 C80.5,40 81.5,41.3 81.5,42.8 L81.5,71.5 C81.5,73.2 80,74.5 78.3,74 C70.5,71.8 61.5,73.5 55.2,78 C54.5,78.5 53.5,78.5 52.8,78 C46.5,73.5 37.5,71.8 29.7,74 C28,74.5 26.5,73.2 26.5,71.5 L26.5,42.8 C26.5,41.3 27.5,40 29,39.5 Z" />
+    <!-- Left open page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,37 C36.5,34.8 46.5,37.2 53,42.5 L53,73.5 C46.2,69.2 37.2,68 29,70.2 C27.8,70.5 26.5,69.5 26.5,68.2 L26.5,39.5 C26.5,38.2 27.6,37.3 29,37 Z" />
+    <!-- Right open page -->
+    <path
+        android:fillColor="#F3EEFF"
+        android:pathData="M79,37 C71.5,34.8 61.5,37.2 55,42.5 L55,73.5 C61.8,69.2 70.8,68 79,70.2 C80.2,70.5 81.5,69.5 81.5,68.2 L81.5,39.5 C81.5,38.2 80.4,37.3 79,37 Z" />
+    <!-- Center spine accent -->
+    <path
+        android:fillColor="#C4B5FD"
+        android:pathData="M53,42.5 L55,42.5 L55,73.5 L53,73.5 Z" />
+    <!-- Manga panel lines on pages -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M32,44 L47.5,45.5 L47.5,48.5 L32,47 Z" />
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M32,51 L47.5,52.5 L47.5,61.5 L32,60 Z" />
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M60.5,45.5 L76,44 L76,47 L60.5,48.5 Z" />
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M60.5,52.5 L76,51 L76,60 L60.5,61.5 Z" />
+</vector>

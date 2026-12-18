@@ -1,0 +1,22 @@
+# BacaManga Baseline Profile (ART AOT optimization for startup, catalog scrolling & Reader)
+Lcom/bacamanga/BacaMangaApp;
+HSPLcom/bacamanga/BacaMangaApp;->onCreate()V
+Lcom/bacamanga/MainActivity;
+HSPLcom/bacamanga/MainActivity;->onCreate(Landroid/os/Bundle;)V
+Lcom/bacamanga/di/AppContainer;
+Lcom/bacamanga/core/DisplayRefreshRateHelper;
+HSPLcom/bacamanga/core/DisplayRefreshRateHelper;->configureAdaptiveRefreshRate(Landroid/app/Activity;)V
+HSPLcom/bacamanga/presentation/home/HomeScreenKt;->**(**)**
+HSPLcom/bacamanga/presentation/home/HomeViewModel;->**(**)**
+HSPLcom/bacamanga/presentation/explore/ExploreScreenKt;->**(**)**
+HSPLcom/bacamanga/presentation/explore/ExploreViewModel;->**(**)**
+HSPLcom/bacamanga/presentation/collection/CollectionScreenKt;->**(**)**
+HSPLcom/bacamanga/presentation/collection/CollectionViewModel;->**(**)**
+HSPLcom/bacamanga/presentation/detail/ComicDetailScreenKt;->**(**)**
+HSPLcom/bacamanga/presentation/detail/ComicDetailViewModel;->**(**)**
+HSPLcom/bacamanga/presentation/components/CommonComponentsKt;->**(**)**
+HSPLcom/bacamanga/reader/ReaderScreenKt;->**(**)**
+HSPLcom/bacamanga/reader/ReaderViewModel;->**(**)**
+HSPLcom/bacamanga/data/repository/MangaRepository;->**(**)**
+HSPLcom/bacamanga/data/repository/CollectionRepository;->**(**)**
+HSPLcom/bacamanga/domain/ContinueReadingResolver;->**(**)**

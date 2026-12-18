@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BacaManga</string>
+    <string name="tagline">Baca Manga, Manhwa, dan Manhua Favoritmu!</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_explore">Jelajah</string>
+    <string name="nav_collection">Koleksi</string>
+    <string name="nav_profile">Profil</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="mangadex_attribution">Data komik dan chapter disediakan oleh MangaDex API. Kredit terjemahan tetap menjadi hak masing-masing grup penerjemah (scanlation group).</string>
+</resources>

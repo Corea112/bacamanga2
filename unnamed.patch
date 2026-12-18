@@ -1,0 +1,52 @@
+Index: app/src/main/java/com/bacamanga/data/remote/supabase/SupabaseConfig.kt
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/src/main/java/com/bacamanga/data/remote/supabase/SupabaseConfig.kt b/app/src/main/java/com/bacamanga/data/remote/supabase/SupabaseConfig.kt
+--- a/app/src/main/java/com/bacamanga/data/remote/supabase/SupabaseConfig.kt
++++ b/app/src/main/java/com/bacamanga/data/remote/supabase/SupabaseConfig.kt	(date 1797599248893)
+@@ -8,8 +8,8 @@
+ import io.ktor.client.engine.okhttp.OkHttp
+ 
+ object SupabaseConfig {
+-    private const val PLACEHOLDER_URL = "https://your-project-id.supabase.co"
+-    private const val PLACEHOLDER_KEY = "your-supabase-anon-key"
++    private const val PLACEHOLDER_URL = "https://kfwclyvznpcijecxcgcs.supabase.co"
++    private const val PLACEHOLDER_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtmd2NseXZ6bnBjaWplY3hjZ2NzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc1OTExOTIsImV4cCI6MjExMzE2NzE5Mn0.JIxzzz-A5iDnIb5hlpugr9efqaVETbsy7GN4gx4ptS4"
+ 
+     val supabaseUrl: String
+         get() = BuildConfig.SUPABASE_URL.trim()
+Index: app/build/generated/source/buildConfig/debug/com/bacamanga/BuildConfig.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/build/generated/source/buildConfig/debug/com/bacamanga/BuildConfig.java b/app/build/generated/source/buildConfig/debug/com/bacamanga/BuildConfig.java
+--- a/app/build/generated/source/buildConfig/debug/com/bacamanga/BuildConfig.java
++++ b/app/build/generated/source/buildConfig/debug/com/bacamanga/BuildConfig.java	(date 1797599248889)
+@@ -11,6 +11,6 @@
+   public static final String VERSION_NAME = "1.0";
+   // Field from default config.
+   public static final String MANGADEX_BASE_URL = "https://api.mangadex.org/";
+-  public static final String SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImN1dHVwYnZndGNzaGV3c2huZG1jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxMjY3OTMsImV4cCI6MjExMjcwMjc5M30.mR6CVjg2B6q9_qHuBRUPjEmP-aM6Hgg6eLK9EhACRfQ";
+-  public static final String SUPABASE_URL = "https://cutupbvgtcshewshndmc.supabase.co";
++  public static final String SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtmd2NseXZ6bnBjaWplY3hjZ2NzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc1OTExOTIsImV4cCI6MjExMzE2NzE5Mn0.JIxzzz-A5iDnIb5hlpugr9efqaVETbsy7GN4gx4ptS4";
++  public static final String SUPABASE_URL = "https://kfwclyvznpcijecxcgcs.supabase.co";
+ }
+Index: .gitignore
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.gitignore b/.gitignore
+--- a/.gitignore
++++ b/.gitignore	(date 1797599248877)
+@@ -14,6 +14,6 @@
+ .externalNativeBuild
+ .cxx
+ local.properties
+-.env
++.env.example
+ debug.keystore
+ .android-preview/

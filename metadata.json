@@ -1,0 +1,6 @@
+{
+  "name": "BacaManga",
+  "description": "Aplikasi pembaca Manga, Manhwa, dan Manhua berbahasa Indonesia menggunakan MangaDex API dan Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
